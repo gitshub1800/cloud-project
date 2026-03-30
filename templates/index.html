@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keelu Ashish | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+    }
+
+    header h1 {
+      font-size: 3rem;
+    }
+
+    header p {
+      margin: 10px 0;
+      font-size: 1.2rem;
+      color: #94a3b8;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #38bdf8;
+      color: #000;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+
+    .skills span {
+      display: inline-block;
+      margin: 5px;
+      padding: 8px 12px;
+      background: #1e293b;
+      border-radius: 5px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: #334155;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #94a3b8;
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>Hi, I'm Ashish 👋</h1>
+    <p>Full Stack Developer | MERN Stack</p>
+    <p>I build scalable web apps and clean user experiences.</p>
+    <a href="#projects" class="btn">View Projects</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I'm a Full Stack Developer skilled in MongoDB, Express.js, React.js, and Node.js.
+    I enjoy building scalable applications with clean UI and efficient backend systems.
+    Strong in Data Structures, OOP, and system design fundamentals.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>JavaScript</span>
+    <span>React.js</span>
+    <span>Node.js</span>
+    <span>Express.js</span>
+    <span>MongoDB</span>
+    <span>Python</span>
+    <span>C++</span>
+    <span>SQL</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>Git</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <div class="card">
+      <h3>🎬 Movies Streaming Platform</h3>
+      <p>MERN stack app with authentication, CRUD, and REST APIs.</p>
+    </div>
+
+    <div class="card">
+      <h3>📊 COVID-19 Dashboard</h3>
+      <p>React-based dashboard with live API data and reusable components.</p>
+    </div>
+
+    <div class="card">
+      <h3>🌦 Weather App</h3>
+      <p>Real-time weather app using OpenWeather API.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>📍 Visakhapatnam, Andhra Pradesh</p>
+  <p>📧 ashishvarama143@gmail.com</p>
+  <p>📞 8500617456</p>
+  <p>
+    🔗 <a href="https://github.com/gitshub1800" target="_blank">GitHub</a> |
+    <a href="https://linkedin.com/in/keelu-ashish" target="_blank">LinkedIn</a>
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Keelu Ashish</p>
+</footer>
+
+</body>
+</html>
